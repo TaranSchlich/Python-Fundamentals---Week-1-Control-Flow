@@ -14,6 +14,7 @@ demonstrates one concept.
 | [`03_data_structures.py`](03_data_structures.py) | Data structures | lists, tuples (immutable), dictionaries |
 | [`04_turtle_drawing.py`](04_turtle_drawing.py) | Turtle graphics | movement, `penup`/`pendown`, looping shapes |
 | [`05_employee_bonus_activity.py`](05_employee_bonus_activity.py) | Module activity | combines all four topics in a bonus calculator |
+| [`06_discussion_challenge_not_equal.py`](06_discussion_challenge_not_equal.py) | Discussion challenge | compares two numbers using only subtraction (no `=`, `==`, `!=`) |
 | [`NOTES.md`](NOTES.md) | Study notes | concept summary for the whole module |
 
 ## Running the code
@@ -25,6 +26,7 @@ python 01_if_statements.py
 python 02_loops.py
 python 03_data_structures.py
 python 05_employee_bonus_activity.py
+python 06_discussion_challenge_not_equal.py
 ```
 
 > **Note:** `04_turtle_drawing.py` opens a graphics window, so it needs a
